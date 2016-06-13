@@ -23,3 +23,7 @@ Now you have a cern box (probably empty):
 5. If you want to copy from one eos to the other:
 
 > eos root://eosuser cp root://eoscms///store/user/amarini/Nero/...blablabla /eos/user/a/amarini/blablabla  
+
+6. XROOTD
+
+>root root://eosuser///eos/user/a/amarini/Nero/test.root
