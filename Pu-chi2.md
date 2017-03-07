@@ -6,7 +6,9 @@ cd NeroProducer/Nero/scripts
 source pu-chi2.sh
 ~~~
 
-run over the ntuples to produce the histogram. This is long. May crash.
+run over the ntuples to produce the histogram. 
+Edit it to change selection.
+This is long. It May crash.
 
 ~~~bash
 python pu-validation.py -L 35687 -l -1 -b
